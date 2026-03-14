@@ -1,0 +1,455 @@
+Airline,Date_of_Journey,Source,Destination,Route,Dep_Time,Arrival_Time,Duration,Total_Stops,Additional_Info,Price
+Jet Airways,19/6/2019,Banglore,Hyderabad,Check logic,20:38,09:24,11h 4m,2 stops,No info,11850
+IndiGo,4/4/2019,Kolkata,Banglore,Check logic,18:31,12:14,12h 28m,2 stops,No info,7763
+Vistara,24/5/2019,Mumbai,Cochin,Check logic,11:44,21:38,7h 3m,1 stop,No info,8208
+Vistara,14/4/2019,Chennai,Cochin,Check logic,12:02,02:16,2h 45m,non-stop,No info,5456
+GoAir,12/3/2019,Chennai,New Delhi,Check logic,11:10,14:55,7h 8m,1 stop,No info,4285
+Air Asia,13/5/2019,Delhi,New Delhi,Check logic,17:41,06:55,5h 58m,1 stop,No info,5847
+SpiceJet,13/3/2019,Mumbai,Hyderabad,Check logic,14:50,00:28,8h 53m,1 stop,No info,5241
+Jet Airways,9/3/2019,Delhi,Hyderabad,Check logic,21:32,21:47,13h 4m,3 stops,No info,20399
+Vistara,26/5/2019,Delhi,Hyderabad,Check logic,17:22,06:49,6h 36m,1 stop,No info,10046
+Vistara,13/3/2019,Mumbai,Hyderabad,Check logic,13:13,08:06,5h 2m,non-stop,No info,5981
+Jet Airways,13/3/2019,Chennai,Banglore,Check logic,03:51,19:11,4h 35m,non-stop,No info,7737
+SpiceJet,22/5/2019,Delhi,Banglore,Check logic,04:28,03:49,13h 31m,3 stops,No info,9697
+GoAir,8/5/2019,Delhi,New Delhi,Check logic,04:02,06:19,12h 13m,2 stops,No info,6783
+Air Asia,21/6/2019,Chennai,Hyderabad,Check logic,09:48,15:02,11h 0m,2 stops,No info,8489
+Multiple carriers,18/5/2019,Delhi,Kolkata,Check logic,13:39,18:00,12h 38m,2 stops,No info,8426
+Jet Airways,18/4/2019,Delhi,New Delhi,Check logic,04:44,22:11,12h 18m,3 stops,No info,21831
+Jet Airways,2/4/2019,Delhi,New Delhi,Check logic,15:09,15:35,9h 14m,1 stop,No info,10230
+Air India,20/5/2019,Banglore,New Delhi,Check logic,04:21,06:32,11h 12m,2 stops,No info,12946
+Air Asia,18/5/2019,Kolkata,Cochin,Check logic,15:34,02:07,8h 7m,2 stops,No info,8852
+GoAir,16/5/2019,Chennai,Kolkata,Check logic,04:25,21:30,8h 5m,1 stop,No info,5542
+Air Asia,19/5/2019,Mumbai,Kolkata,Check logic,21:00,20:38,5h 18m,1 stop,No info,5956
+IndiGo,21/3/2019,Banglore,Cochin,Check logic,22:33,12:23,3h 4m,non-stop,No info,5377
+IndiGo,3/5/2019,Mumbai,New Delhi,Check logic,05:18,19:55,3h 51m,non-stop,No info,4499
+SpiceJet,17/4/2019,Delhi,Banglore,Check logic,11:35,04:28,10h 54m,2 stops,No info,7714
+Vistara,4/5/2019,Banglore,Kolkata,Check logic,10:53,00:30,8h 13m,1 stop,No info,11188
+GoAir,8/4/2019,Chennai,Cochin,Check logic,16:15,04:48,6h 34m,1 stop,No info,6273
+GoAir,15/5/2019,Kolkata,Cochin,Check logic,06:40,20:39,10h 50m,2 stops,No info,6494
+Jet Airways,9/6/2019,Banglore,Cochin,Check logic,04:20,21:29,9h 46m,2 stops,No info,16757
+SpiceJet,15/6/2019,Banglore,New Delhi,Check logic,09:06,12:46,13h 28m,3 stops,No info,7311
+SpiceJet,22/6/2019,Chennai,Banglore,Check logic,20:30,03:28,9h 36m,1 stop,No info,5073
+IndiGo,19/3/2019,Chennai,Banglore,Check logic,13:17,17:16,12h 42m,2 stops,No info,9398
+SpiceJet,20/4/2019,Kolkata,Hyderabad,Check logic,22:34,10:06,3h 21m,non-stop,No info,3583
+Multiple carriers,18/3/2019,Chennai,Kolkata,Check logic,22:19,06:10,6h 34m,non-stop,No info,5273
+Air India,27/4/2019,Chennai,Kolkata,Check logic,11:18,21:13,9h 12m,1 stop,No info,7325
+SpiceJet,23/3/2019,Mumbai,New Delhi,Check logic,05:55,02:15,9h 45m,1 stop,No info,6948
+GoAir,6/5/2019,Chennai,Banglore,Check logic,00:54,22:45,12h 58m,3 stops,No info,9125
+Multiple carriers,13/4/2019,Delhi,Kolkata,Check logic,03:43,02:27,12h 2m,3 stops,No info,9583
+SpiceJet,18/5/2019,Kolkata,New Delhi,Check logic,11:25,21:30,7h 57m,1 stop,No info,7124
+Multiple carriers,2/6/2019,Delhi,Hyderabad,Check logic,11:32,09:33,3h 27m,non-stop,No info,3818
+Jet Airways,4/3/2019,Delhi,New Delhi,Check logic,14:44,11:18,6h 43m,1 stop,No info,10045
+Air Asia,4/5/2019,Mumbai,Kolkata,Check logic,15:08,13:28,13h 13m,3 stops,No info,8368
+Air India,9/3/2019,Chennai,New Delhi,Check logic,10:51,00:52,8h 49m,2 stops,No info,10565
+Jet Airways,26/4/2019,Mumbai,Cochin,Check logic,21:45,13:39,8h 30m,1 stop,No info,12561
+Multiple carriers,10/3/2019,Kolkata,New Delhi,Check logic,02:24,18:33,14h 20m,3 stops,No info,10770
+SpiceJet,4/4/2019,Banglore,Hyderabad,Check logic,14:37,10:55,8h 19m,1 stop,No info,6425
+GoAir,3/3/2019,Mumbai,Kolkata,Check logic,15:45,07:24,10h 43m,2 stops,No info,8799
+Air India,9/3/2019,Chennai,New Delhi,Check logic,11:16,20:23,12h 27m,3 stops,No info,10795
+GoAir,10/3/2019,Delhi,New Delhi,Check logic,14:58,09:39,8h 7m,1 stop,No info,6803
+GoAir,27/3/2019,Banglore,Kolkata,Check logic,03:23,09:39,4h 15m,non-stop,No info,4081
+IndiGo,12/6/2019,Mumbai,Banglore,Check logic,15:48,01:40,2h 20m,non-stop,No info,3854
+Vistara,1/6/2019,Delhi,Kolkata,Check logic,10:26,16:39,4h 5m,non-stop,No info,6595
+Jet Airways,7/3/2019,Delhi,Banglore,Check logic,20:28,05:22,14h 51m,3 stops,No info,15930
+Jet Airways,9/4/2019,Kolkata,Hyderabad,Check logic,06:02,09:32,11h 11m,2 stops,No info,12829
+SpiceJet,14/5/2019,Delhi,Banglore,Check logic,00:30,18:45,7h 7m,1 stop,No info,5173
+Jet Airways,8/3/2019,Chennai,Cochin,Check logic,20:24,14:27,11h 7m,3 stops,No info,13885
+Jet Airways,15/3/2019,Banglore,Cochin,Check logic,14:19,15:16,12h 40m,3 stops,No info,19094
+SpiceJet,5/3/2019,Banglore,New Delhi,Check logic,16:53,01:50,12h 39m,2 stops,No info,6546
+IndiGo,22/5/2019,Mumbai,Kolkata,Check logic,11:55,10:54,4h 15m,non-stop,No info,3819
+Multiple carriers,6/6/2019,Delhi,Cochin,Check logic,02:15,04:05,5h 13m,1 stop,No info,5896
+Jet Airways,11/5/2019,Mumbai,Banglore,Check logic,19:29,13:57,8h 36m,2 stops,No info,12660
+Multiple carriers,9/6/2019,Banglore,Hyderabad,Check logic,13:20,22:08,15h 26m,3 stops,No info,10446
+Jet Airways,26/6/2019,Chennai,Hyderabad,Check logic,09:30,15:02,7h 41m,1 stop,No info,12076
+Vistara,2/6/2019,Banglore,Kolkata,Check logic,08:37,15:30,11h 38m,3 stops,No info,12127
+Air India,4/3/2019,Mumbai,Cochin,Check logic,04:40,12:27,6h 29m,non-stop,No info,4729
+GoAir,22/6/2019,Kolkata,New Delhi,Check logic,01:30,07:31,5h 39m,1 stop,No info,5051
+SpiceJet,19/3/2019,Delhi,Hyderabad,Check logic,06:57,17:24,15h 55m,3 stops,No info,9087
+Air India,12/5/2019,Delhi,Hyderabad,Check logic,01:06,07:53,12h 0m,3 stops,No info,12839
+Multiple carriers,8/5/2019,Kolkata,Banglore,Check logic,17:21,22:26,6h 5m,1 stop,No info,5289
+GoAir,9/4/2019,Banglore,Cochin,Check logic,17:16,10:36,9h 36m,1 stop,No info,5076
+Vistara,19/3/2019,Kolkata,Banglore,Check logic,15:49,09:13,10h 40m,2 stops,No info,13972
+GoAir,16/4/2019,Delhi,Banglore,Check logic,05:31,08:38,6h 26m,non-stop,No info,4102
+SpiceJet,13/3/2019,Chennai,Kolkata,Check logic,00:06,07:14,14h 44m,3 stops,No info,8889
+Jet Airways,17/6/2019,Chennai,Banglore,Check logic,07:02,21:18,9h 9m,1 stop,No info,9041
+Multiple carriers,3/6/2019,Kolkata,New Delhi,Check logic,04:29,14:57,11h 26m,3 stops,No info,10930
+IndiGo,6/3/2019,Delhi,Kolkata,Check logic,06:58,00:46,13h 25m,3 stops,No info,9197
+Air India,8/5/2019,Chennai,New Delhi,Check logic,21:55,00:54,5h 39m,non-stop,No info,6775
+Air India,25/3/2019,Mumbai,New Delhi,Check logic,20:33,01:22,7h 50m,1 stop,No info,9466
+Air India,6/3/2019,Delhi,Cochin,Check logic,18:30,11:58,11h 58m,3 stops,No info,14575
+Jet Airways,11/6/2019,Chennai,New Delhi,Check logic,18:23,09:17,6h 57m,1 stop,No info,14036
+IndiGo,4/5/2019,Mumbai,Kolkata,Check logic,07:48,21:41,6h 25m,non-stop,No info,3965
+Air India,23/5/2019,Mumbai,Banglore,Check logic,00:22,17:56,8h 52m,2 stops,No info,7899
+Multiple carriers,13/5/2019,Mumbai,Banglore,Check logic,02:26,14:58,14h 8m,3 stops,No info,9085
+SpiceJet,16/5/2019,Chennai,Hyderabad,Check logic,19:05,01:27,11h 22m,2 stops,No info,7007
+GoAir,12/5/2019,Mumbai,Kolkata,Check logic,14:17,01:35,8h 49m,2 stops,No info,8190
+Air India,16/3/2019,Delhi,Hyderabad,Check logic,12:22,05:03,11h 49m,2 stops,No info,13139
+GoAir,13/6/2019,Chennai,New Delhi,Check logic,17:27,20:49,14h 3m,3 stops,No info,9084
+Jet Airways,27/5/2019,Kolkata,New Delhi,Check logic,06:53,06:20,12h 23m,2 stops,No info,11538
+Air Asia,11/4/2019,Mumbai,Banglore,Check logic,13:24,00:40,10h 1m,2 stops,No info,6930
+Air Asia,14/6/2019,Chennai,New Delhi,Check logic,20:25,22:12,4h 20m,non-stop,No info,3189
+Multiple carriers,15/3/2019,Delhi,Banglore,Check logic,10:45,14:54,12h 43m,3 stops,No info,10347
+GoAir,14/4/2019,Banglore,Cochin,Check logic,16:55,19:36,4h 53m,non-stop,No info,3773
+IndiGo,22/3/2019,Delhi,Cochin,Check logic,10:32,07:14,11h 54m,3 stops,No info,10838
+Multiple carriers,27/6/2019,Kolkata,Banglore,Check logic,06:46,13:25,12h 11m,2 stops,No info,8156
+Air India,17/3/2019,Banglore,Hyderabad,Check logic,08:06,09:12,2h 46m,non-stop,No info,5802
+Jet Airways,20/3/2019,Delhi,Banglore,Check logic,08:06,16:01,6h 29m,non-stop,No info,8042
+IndiGo,4/4/2019,Delhi,New Delhi,Check logic,04:12,02:08,2h 36m,non-stop,No info,3840
+Vistara,13/4/2019,Kolkata,Cochin,Check logic,14:07,15:58,10h 13m,2 stops,No info,10054
+Multiple carriers,11/3/2019,Banglore,New Delhi,Check logic,03:11,22:43,3h 33m,non-stop,No info,5274
+Air Asia,12/5/2019,Delhi,Hyderabad,Check logic,17:37,12:06,6h 33m,non-stop,No info,3798
+Air India,26/6/2019,Delhi,Kolkata,Check logic,08:53,22:31,12h 39m,2 stops,No info,9088
+Air India,10/4/2019,Delhi,Banglore,Check logic,15:18,12:06,6h 13m,1 stop,No info,7139
+GoAir,15/3/2019,Delhi,New Delhi,Check logic,18:36,18:00,4h 30m,non-stop,No info,3710
+Jet Airways,26/6/2019,Kolkata,New Delhi,Check logic,21:35,20:00,15h 13m,3 stops,No info,20982
+GoAir,17/5/2019,Mumbai,Banglore,Check logic,14:44,19:08,8h 46m,2 stops,No info,7600
+Air India,19/5/2019,Chennai,Kolkata,Check logic,06:43,11:43,12h 34m,3 stops,No info,11099
+IndiGo,26/5/2019,Delhi,Hyderabad,Check logic,17:44,11:06,9h 4m,2 stops,No info,7521
+Jet Airways,10/4/2019,Mumbai,Hyderabad,Check logic,15:23,09:37,8h 8m,1 stop,No info,13830
+Air India,9/4/2019,Mumbai,Banglore,Check logic,00:14,06:01,9h 14m,2 stops,No info,10401
+SpiceJet,4/5/2019,Mumbai,New Delhi,Check logic,13:42,16:49,7h 48m,1 stop,No info,6389
+Air India,1/6/2019,Kolkata,Cochin,Check logic,10:26,18:10,5h 43m,non-stop,No info,5803
+Air India,7/4/2019,Kolkata,Banglore,Check logic,22:01,08:34,11h 36m,3 stops,No info,16552
+Jet Airways,4/4/2019,Banglore,Hyderabad,Check logic,21:41,18:23,3h 56m,non-stop,No info,7296
+Vistara,17/3/2019,Chennai,New Delhi,Check logic,17:36,08:05,4h 38m,non-stop,No info,6598
+IndiGo,19/5/2019,Chennai,New Delhi,Check logic,04:24,00:43,7h 49m,1 stop,No info,5290
+Vistara,17/4/2019,Delhi,Banglore,Check logic,03:45,01:40,12h 9m,3 stops,No info,17635
+SpiceJet,11/6/2019,Delhi,Kolkata,Check logic,20:25,09:26,2h 55m,non-stop,No info,3773
+SpiceJet,6/6/2019,Kolkata,Hyderabad,Check logic,05:20,01:40,8h 36m,2 stops,No info,5686
+Air India,15/4/2019,Mumbai,Kolkata,Check logic,01:31,04:43,14h 2m,3 stops,No info,10456
+Air India,27/3/2019,Chennai,Cochin,Check logic,00:25,09:14,8h 48m,1 stop,No info,6601
+Air India,1/6/2019,Chennai,Kolkata,Check logic,21:44,19:46,8h 3m,2 stops,No info,9343
+Vistara,8/5/2019,Mumbai,Hyderabad,Check logic,22:10,18:31,6h 51m,non-stop,No info,6086
+Jet Airways,14/3/2019,Mumbai,Banglore,Check logic,05:35,06:38,3h 8m,non-stop,No info,8020
+Air Asia,20/3/2019,Banglore,Kolkata,Check logic,15:48,01:45,8h 32m,1 stop,No info,4968
+IndiGo,6/6/2019,Banglore,New Delhi,Check logic,03:22,16:06,13h 15m,3 stops,No info,10277
+Air Asia,21/3/2019,Banglore,New Delhi,Check logic,00:04,01:02,15h 9m,3 stops,No info,7774
+SpiceJet,18/4/2019,Mumbai,Banglore,Check logic,12:53,05:18,12h 47m,2 stops,No info,7298
+SpiceJet,16/3/2019,Chennai,Hyderabad,Check logic,05:25,02:35,8h 43m,1 stop,No info,5846
+Air India,23/3/2019,Banglore,Hyderabad,Check logic,03:10,18:21,8h 26m,1 stop,No info,8616
+Jet Airways,12/6/2019,Mumbai,New Delhi,Check logic,19:11,15:43,2h 27m,non-stop,No info,9369
+GoAir,8/6/2019,Banglore,New Delhi,Check logic,19:41,12:20,2h 30m,non-stop,No info,4040
+SpiceJet,2/6/2019,Delhi,Banglore,Check logic,20:31,10:30,11h 21m,3 stops,No info,7372
+Vistara,5/6/2019,Mumbai,Cochin,Check logic,12:54,04:14,4h 25m,non-stop,No info,5035
+GoAir,22/6/2019,Kolkata,Banglore,Check logic,04:00,12:42,2h 7m,non-stop,No info,2919
+SpiceJet,3/4/2019,Kolkata,Hyderabad,Check logic,18:24,21:17,8h 46m,2 stops,No info,8408
+Jet Airways,26/5/2019,Banglore,Hyderabad,Check logic,09:18,10:19,13h 11m,3 stops,No info,13518
+Vistara,15/3/2019,Banglore,New Delhi,Check logic,04:23,18:54,12h 8m,3 stops,No info,17496
+SpiceJet,10/5/2019,Banglore,New Delhi,Check logic,18:51,20:35,9h 34m,1 stop,No info,5312
+IndiGo,4/5/2019,Banglore,Kolkata,Check logic,00:09,00:19,9h 56m,2 stops,No info,5546
+Vistara,5/4/2019,Banglore,New Delhi,Check logic,07:41,15:01,7h 4m,1 stop,No info,10048
+IndiGo,11/3/2019,Kolkata,New Delhi,Check logic,16:40,18:06,11h 57m,3 stops,No info,9068
+GoAir,21/3/2019,Mumbai,New Delhi,Check logic,13:47,02:32,2h 57m,non-stop,No info,3836
+Air India,12/5/2019,Mumbai,Hyderabad,Check logic,05:58,14:11,12h 36m,3 stops,No info,15834
+GoAir,4/4/2019,Delhi,Cochin,Check logic,06:46,22:30,2h 30m,non-stop,No info,4457
+Air Asia,11/3/2019,Chennai,Cochin,Check logic,02:46,10:00,11h 56m,2 stops,No info,8703
+Vistara,6/4/2019,Kolkata,Cochin,Check logic,03:20,12:48,3h 45m,non-stop,No info,6428
+Vistara,19/4/2019,Delhi,New Delhi,Check logic,20:26,15:13,5h 2m,non-stop,No info,7377
+Air Asia,13/6/2019,Banglore,New Delhi,Check logic,08:57,05:21,12h 29m,2 stops,No info,5416
+SpiceJet,27/5/2019,Banglore,Kolkata,Check logic,01:01,11:35,6h 38m,1 stop,No info,4312
+IndiGo,1/5/2019,Mumbai,New Delhi,Check logic,02:04,18:08,6h 44m,1 stop,No info,4944
+Multiple carriers,20/5/2019,Mumbai,Cochin,Check logic,15:30,19:32,5h 47m,non-stop,No info,4718
+Multiple carriers,1/5/2019,Kolkata,Banglore,Check logic,03:48,08:20,4h 30m,non-stop,No info,4608
+SpiceJet,11/6/2019,Delhi,Kolkata,Check logic,04:22,09:53,3h 30m,non-stop,No info,3036
+GoAir,25/3/2019,Chennai,Kolkata,Check logic,18:42,02:00,7h 5m,1 stop,No info,5816
+GoAir,11/3/2019,Delhi,Banglore,Check logic,01:44,00:07,13h 53m,3 stops,No info,9516
+IndiGo,2/4/2019,Chennai,New Delhi,Check logic,04:29,19:35,8h 36m,2 stops,No info,6203
+Jet Airways,26/5/2019,Mumbai,Hyderabad,Check logic,22:49,03:16,6h 17m,non-stop,No info,10078
+Jet Airways,2/4/2019,Banglore,Kolkata,Check logic,14:49,21:23,12h 37m,3 stops,No info,20004
+IndiGo,27/5/2019,Mumbai,New Delhi,Check logic,22:19,09:15,8h 18m,2 stops,No info,8253
+GoAir,19/6/2019,Kolkata,Banglore,Check logic,22:49,12:48,10h 28m,2 stops,No info,7467
+GoAir,19/6/2019,Delhi,New Delhi,Check logic,10:11,08:23,5h 48m,non-stop,No info,3521
+GoAir,23/6/2019,Kolkata,Hyderabad,Check logic,04:30,22:55,10h 34m,2 stops,No info,9266
+IndiGo,21/4/2019,Kolkata,Banglore,Check logic,20:16,09:36,12h 50m,2 stops,No info,6782
+Jet Airways,5/6/2019,Mumbai,Hyderabad,Check logic,05:39,14:49,11h 57m,2 stops,No info,14301
+IndiGo,25/3/2019,Delhi,Banglore,Check logic,19:22,01:19,6h 5m,non-stop,No info,3420
+IndiGo,10/5/2019,Delhi,Kolkata,Check logic,11:04,15:45,5h 18m,1 stop,No info,4984
+GoAir,24/5/2019,Mumbai,Hyderabad,Check logic,14:05,04:21,4h 11m,non-stop,No info,3783
+GoAir,3/4/2019,Kolkata,New Delhi,Check logic,01:48,11:27,6h 51m,1 stop,No info,6775
+Multiple carriers,12/6/2019,Chennai,Banglore,Check logic,20:47,19:09,14h 36m,3 stops,No info,8455
+Jet Airways,8/6/2019,Mumbai,Kolkata,Check logic,01:27,02:44,9h 38m,1 stop,No info,11041
+Air Asia,21/5/2019,Chennai,Hyderabad,Check logic,10:49,05:07,12h 18m,3 stops,No info,8535
+Air India,4/4/2019,Mumbai,Banglore,Check logic,19:09,21:48,5h 9m,1 stop,No info,7299
+SpiceJet,11/5/2019,Banglore,New Delhi,Check logic,05:43,00:52,9h 2m,1 stop,No info,5707
+Vistara,7/5/2019,Chennai,Kolkata,Check logic,19:47,03:52,11h 25m,2 stops,No info,13667
+Multiple carriers,23/3/2019,Banglore,Kolkata,Check logic,13:00,10:48,2h 32m,non-stop,No info,3321
+GoAir,5/6/2019,Mumbai,Cochin,Check logic,01:27,18:18,9h 19m,1 stop,No info,7167
+GoAir,1/3/2019,Chennai,New Delhi,Check logic,09:33,22:23,15h 21m,3 stops,No info,7078
+IndiGo,9/5/2019,Banglore,New Delhi,Check logic,19:00,15:12,4h 44m,non-stop,No info,4543
+Air India,24/4/2019,Kolkata,New Delhi,Check logic,06:40,11:03,15h 18m,3 stops,No info,10697
+SpiceJet,26/6/2019,Kolkata,Banglore,Check logic,08:54,08:24,13h 16m,3 stops,No info,10640
+Vistara,9/6/2019,Chennai,Hyderabad,Check logic,22:19,18:38,3h 55m,non-stop,No info,7081
+Air Asia,6/5/2019,Mumbai,Banglore,Check logic,17:43,07:23,5h 49m,non-stop,No info,4273
+IndiGo,16/5/2019,Chennai,Banglore,Check logic,02:22,16:31,14h 13m,3 stops,No info,10217
+Multiple carriers,26/3/2019,Mumbai,Kolkata,Check logic,09:52,02:06,5h 46m,1 stop,No info,5910
+SpiceJet,27/3/2019,Banglore,Hyderabad,Check logic,03:53,20:25,2h 2m,non-stop,No info,2808
+IndiGo,14/6/2019,Banglore,Kolkata,Check logic,20:41,19:47,9h 5m,1 stop,No info,4632
+Jet Airways,19/6/2019,Delhi,Kolkata,Check logic,16:30,05:52,6h 36m,1 stop,No info,9392
+Air Asia,24/5/2019,Delhi,Kolkata,Check logic,19:04,16:49,14h 34m,3 stops,No info,8588
+IndiGo,14/6/2019,Chennai,New Delhi,Check logic,04:35,17:08,13h 30m,3 stops,No info,6761
+Air Asia,16/5/2019,Delhi,Hyderabad,Check logic,08:03,05:28,11h 49m,2 stops,No info,5294
+Jet Airways,1/5/2019,Chennai,Banglore,Check logic,19:19,21:11,13h 1m,3 stops,No info,18833
+Multiple carriers,6/4/2019,Chennai,Cochin,Check logic,04:05,05:12,9h 14m,1 stop,No info,6280
+GoAir,20/3/2019,Delhi,Cochin,Check logic,01:32,04:48,3h 16m,non-stop,No info,3553
+SpiceJet,22/6/2019,Chennai,Kolkata,Check logic,13:48,19:52,10h 8m,2 stops,No info,7751
+Air India,4/6/2019,Chennai,New Delhi,Check logic,00:26,08:20,6h 55m,1 stop,No info,8412
+Jet Airways,17/4/2019,Chennai,Kolkata,Check logic,07:28,05:25,6h 30m,1 stop,No info,12298
+Air Asia,16/6/2019,Chennai,New Delhi,Check logic,14:11,17:32,6h 25m,1 stop,No info,4998
+Air India,5/6/2019,Delhi,Kolkata,Check logic,07:37,09:51,12h 24m,3 stops,No info,12954
+GoAir,23/3/2019,Kolkata,Hyderabad,Check logic,12:14,15:15,11h 49m,3 stops,No info,6929
+IndiGo,14/4/2019,Delhi,Cochin,Check logic,04:38,06:03,7h 51m,1 stop,No info,4597
+Air Asia,15/4/2019,Banglore,Kolkata,Check logic,12:47,15:02,13h 52m,3 stops,No info,9054
+Multiple carriers,21/6/2019,Delhi,New Delhi,Check logic,09:04,10:01,3h 3m,non-stop,No info,4598
+SpiceJet,22/4/2019,Delhi,Banglore,Check logic,21:25,17:11,12h 8m,3 stops,No info,8337
+Air India,6/4/2019,Chennai,Kolkata,Check logic,06:18,08:47,9h 24m,1 stop,No info,9552
+Jet Airways,22/5/2019,Delhi,Banglore,Check logic,15:58,22:04,4h 47m,non-stop,No info,6169
+Multiple carriers,11/6/2019,Delhi,Cochin,Check logic,19:24,11:23,6h 26m,non-stop,No info,3820
+Air Asia,9/4/2019,Delhi,Kolkata,Check logic,17:21,12:29,13h 18m,3 stops,No info,8260
+Jet Airways,23/4/2019,Banglore,Kolkata,Check logic,14:07,14:07,14h 31m,3 stops,No info,16250
+Air India,22/3/2019,Banglore,Cochin,Check logic,19:02,21:10,5h 47m,1 stop,No info,7796
+Air India,1/3/2019,Mumbai,Hyderabad,Check logic,20:00,10:11,6h 42m,non-stop,No info,5398
+Multiple carriers,27/6/2019,Banglore,New Delhi,Check logic,14:21,05:01,9h 34m,2 stops,No info,7790
+SpiceJet,27/3/2019,Delhi,Banglore,Check logic,06:30,08:54,11h 7m,2 stops,No info,8287
+Air Asia,11/4/2019,Chennai,New Delhi,Check logic,13:11,20:08,9h 23m,2 stops,No info,7022
+IndiGo,26/5/2019,Banglore,Kolkata,Check logic,22:05,05:22,11h 45m,3 stops,No info,8211
+GoAir,26/5/2019,Chennai,Cochin,Check logic,12:39,00:43,9h 29m,2 stops,No info,8021
+SpiceJet,9/6/2019,Chennai,Hyderabad,Check logic,18:17,00:49,14h 30m,3 stops,No info,6992
+SpiceJet,3/6/2019,Chennai,Kolkata,Check logic,02:22,12:09,15h 30m,3 stops,No info,9303
+GoAir,8/3/2019,Chennai,Cochin,Check logic,22:28,02:48,15h 43m,3 stops,No info,6444
+GoAir,19/3/2019,Mumbai,Kolkata,Check logic,05:12,00:21,5h 36m,1 stop,No info,4515
+Jet Airways,12/6/2019,Mumbai,New Delhi,Check logic,19:20,18:31,12h 8m,2 stops,No info,17131
+Air Asia,11/5/2019,Mumbai,New Delhi,Check logic,10:07,04:47,12h 45m,3 stops,No info,10388
+IndiGo,8/4/2019,Kolkata,Cochin,Check logic,22:11,20:58,10h 6m,2 stops,No info,7169
+Vistara,9/5/2019,Banglore,Hyderabad,Check logic,02:11,16:05,10h 6m,2 stops,No info,11120
+Vistara,27/6/2019,Banglore,Cochin,Check logic,21:42,21:37,5h 53m,non-stop,No info,6081
+GoAir,24/3/2019,Delhi,Cochin,Check logic,08:01,22:25,9h 10m,1 stop,No info,6378
+IndiGo,2/4/2019,Chennai,Banglore,Check logic,20:18,10:15,14h 20m,3 stops,No info,11381
+Air Asia,1/6/2019,Banglore,Cochin,Check logic,05:32,12:05,7h 4m,1 stop,No info,6383
+Air Asia,21/5/2019,Chennai,New Delhi,Check logic,18:34,05:33,7h 25m,1 stop,No info,4204
+Multiple carriers,18/6/2019,Kolkata,Cochin,Check logic,16:31,03:53,7h 24m,1 stop,No info,6069
+Vistara,16/3/2019,Kolkata,Banglore,Check logic,00:36,17:22,11h 48m,3 stops,No info,11937
+Air Asia,14/4/2019,Chennai,Hyderabad,Check logic,14:48,05:15,10h 30m,2 stops,No info,7186
+Multiple carriers,13/5/2019,Kolkata,Banglore,Check logic,06:46,13:53,12h 51m,2 stops,No info,8876
+IndiGo,25/3/2019,Delhi,Banglore,Check logic,06:11,04:27,5h 11m,non-stop,No info,4440
+Jet Airways,9/4/2019,Mumbai,Cochin,Check logic,22:39,02:58,11h 26m,2 stops,No info,12984
+GoAir,6/5/2019,Delhi,New Delhi,Check logic,12:09,10:07,2h 24m,non-stop,No info,4501
+IndiGo,20/5/2019,Delhi,Cochin,Check logic,13:24,05:58,7h 35m,1 stop,No info,6599
+Jet Airways,4/5/2019,Mumbai,Kolkata,Check logic,20:24,12:38,8h 19m,2 stops,No info,12252
+Jet Airways,4/4/2019,Banglore,New Delhi,Check logic,21:07,16:18,9h 21m,1 stop,No info,10248
+GoAir,5/5/2019,Delhi,Banglore,Check logic,01:39,17:51,12h 10m,2 stops,No info,7298
+Air India,4/6/2019,Mumbai,Banglore,Check logic,19:23,19:44,12h 54m,3 stops,No info,14426
+Vistara,3/6/2019,Kolkata,Cochin,Check logic,12:18,11:06,14h 51m,3 stops,No info,16996
+GoAir,23/4/2019,Delhi,New Delhi,Check logic,03:15,16:45,2h 27m,non-stop,No info,3858
+Multiple carriers,26/5/2019,Delhi,Cochin,Check logic,22:34,14:27,10h 47m,2 stops,No info,5406
+Air India,26/4/2019,Delhi,Hyderabad,Check logic,19:26,02:38,11h 17m,3 stops,No info,12171
+Jet Airways,16/5/2019,Banglore,Kolkata,Check logic,04:34,02:08,12h 28m,2 stops,No info,14246
+GoAir,7/6/2019,Kolkata,Banglore,Check logic,05:55,19:15,5h 33m,non-stop,No info,3093
+Jet Airways,2/5/2019,Chennai,Cochin,Check logic,21:34,20:40,11h 42m,3 stops,No info,15817
+Air India,2/4/2019,Chennai,New Delhi,Check logic,12:49,04:32,15h 8m,3 stops,No info,16624
+Multiple carriers,19/5/2019,Kolkata,Hyderabad,Check logic,21:36,13:01,12h 52m,2 stops,No info,8718
+SpiceJet,2/5/2019,Chennai,Kolkata,Check logic,18:24,15:08,9h 3m,1 stop,No info,4589
+GoAir,1/5/2019,Delhi,Cochin,Check logic,19:00,11:03,9h 36m,2 stops,No info,7613
+Air Asia,26/3/2019,Chennai,Cochin,Check logic,06:01,10:49,12h 42m,3 stops,No info,8866
+Jet Airways,16/3/2019,Delhi,Banglore,Check logic,10:14,04:32,2h 10m,non-stop,No info,7916
+Multiple carriers,25/6/2019,Delhi,New Delhi,Check logic,05:29,12:17,9h 4m,1 stop,No info,6072
+IndiGo,22/4/2019,Kolkata,Banglore,Check logic,13:21,20:33,9h 3m,2 stops,No info,5482
+Jet Airways,13/5/2019,Delhi,New Delhi,Check logic,15:37,11:44,12h 7m,3 stops,No info,20400
+SpiceJet,4/5/2019,Delhi,Cochin,Check logic,04:06,06:08,12h 37m,3 stops,No info,7777
+SpiceJet,5/3/2019,Banglore,Cochin,Check logic,00:18,09:42,14h 16m,3 stops,No info,11371
+Multiple carriers,10/3/2019,Mumbai,New Delhi,Check logic,05:48,05:49,5h 31m,1 stop,No info,6595
+GoAir,13/6/2019,Chennai,Banglore,Check logic,08:00,20:12,7h 22m,1 stop,No info,5053
+Vistara,26/6/2019,Mumbai,Cochin,Check logic,18:06,22:27,11h 27m,2 stops,No info,12549
+Air India,12/5/2019,Chennai,Kolkata,Check logic,06:23,20:55,12h 8m,3 stops,No info,15792
+IndiGo,19/6/2019,Chennai,Banglore,Check logic,12:21,15:22,4h 41m,non-stop,No info,4128
+IndiGo,10/3/2019,Chennai,Banglore,Check logic,21:21,00:48,12h 47m,2 stops,No info,8912
+Vistara,1/3/2019,Delhi,Kolkata,Check logic,14:29,04:33,11h 49m,2 stops,No info,8646
+Air Asia,20/6/2019,Chennai,Banglore,Check logic,12:49,02:17,12h 0m,2 stops,No info,6072
+Jet Airways,9/3/2019,Mumbai,New Delhi,Check logic,20:46,07:14,3h 30m,non-stop,No info,7473
+Multiple carriers,3/4/2019,Banglore,Cochin,Check logic,05:38,00:56,9h 33m,1 stop,No info,4110
+Multiple carriers,15/3/2019,Banglore,Kolkata,Check logic,04:46,11:08,5h 1m,1 stop,No info,4494
+Air India,26/5/2019,Chennai,Cochin,Check logic,12:57,04:49,8h 37m,2 stops,No info,10566
+Air India,5/3/2019,Chennai,New Delhi,Check logic,01:30,22:08,5h 7m,1 stop,No info,9449
+Jet Airways,22/4/2019,Chennai,Banglore,Check logic,08:27,10:16,12h 46m,3 stops,No info,20619
+Air Asia,26/3/2019,Delhi,Kolkata,Check logic,14:36,09:53,7h 33m,1 stop,No info,5325
+IndiGo,4/4/2019,Banglore,Kolkata,Check logic,22:29,17:15,12h 42m,3 stops,No info,9038
+GoAir,10/5/2019,Delhi,Hyderabad,Check logic,03:50,17:34,14h 42m,3 stops,No info,7595
+SpiceJet,18/3/2019,Chennai,Kolkata,Check logic,22:22,08:49,4h 22m,non-stop,No info,3435
+IndiGo,4/5/2019,Delhi,New Delhi,Check logic,15:58,15:24,6h 18m,non-stop,No info,4514
+GoAir,3/4/2019,Kolkata,New Delhi,Check logic,17:23,19:40,8h 33m,2 stops,No info,7957
+SpiceJet,14/6/2019,Chennai,New Delhi,Check logic,04:15,01:07,11h 35m,2 stops,No info,6888
+Multiple carriers,5/3/2019,Chennai,New Delhi,Check logic,22:35,17:45,2h 8m,non-stop,No info,3732
+Vistara,6/4/2019,Banglore,New Delhi,Check logic,16:47,14:56,12h 55m,2 stops,No info,10324
+Jet Airways,22/3/2019,Banglore,New Delhi,Check logic,16:35,13:44,8h 9m,1 stop,No info,10695
+Jet Airways,8/6/2019,Kolkata,New Delhi,Check logic,05:20,17:23,8h 54m,1 stop,No info,11510
+SpiceJet,18/4/2019,Delhi,Kolkata,Check logic,22:52,10:48,4h 23m,non-stop,No info,3658
+Air India,17/4/2019,Delhi,Cochin,Check logic,03:09,22:04,9h 32m,1 stop,No info,7094
+Air Asia,9/5/2019,Kolkata,New Delhi,Check logic,10:15,07:08,12h 55m,2 stops,No info,5191
+Air Asia,6/6/2019,Delhi,Banglore,Check logic,19:04,05:42,6h 22m,1 stop,No info,5485
+Multiple carriers,7/5/2019,Chennai,New Delhi,Check logic,19:10,13:57,6h 37m,non-stop,No info,4053
+Vistara,14/5/2019,Delhi,Banglore,Check logic,20:27,06:29,10h 42m,2 stops,No info,13376
+Jet Airways,24/3/2019,Mumbai,Cochin,Check logic,17:35,04:13,8h 32m,2 stops,No info,10702
+Vistara,5/4/2019,Delhi,Cochin,Check logic,05:20,16:51,6h 53m,1 stop,No info,7781
+GoAir,23/3/2019,Delhi,New Delhi,Check logic,10:56,21:09,6h 15m,1 stop,No info,4444
+Multiple carriers,15/6/2019,Kolkata,New Delhi,Check logic,16:19,11:45,9h 35m,2 stops,No info,7728
+Air Asia,7/4/2019,Kolkata,Cochin,Check logic,03:49,07:01,8h 45m,1 stop,No info,5226
+GoAir,25/4/2019,Mumbai,Cochin,Check logic,19:04,01:13,11h 51m,3 stops,No info,9936
+Air Asia,6/4/2019,Mumbai,Hyderabad,Check logic,15:28,09:32,8h 12m,1 stop,No info,4184
+SpiceJet,11/5/2019,Kolkata,Banglore,Check logic,06:06,17:56,5h 11m,non-stop,No info,2757
+Jet Airways,25/5/2019,Delhi,Hyderabad,Check logic,04:15,16:50,7h 19m,1 stop,No info,11357
+Multiple carriers,5/3/2019,Kolkata,Banglore,Check logic,04:57,13:54,2h 40m,non-stop,No info,4293
+Vistara,4/4/2019,Banglore,New Delhi,Check logic,13:53,01:41,3h 35m,non-stop,No info,8254
+Vistara,22/3/2019,Delhi,New Delhi,Check logic,18:53,13:47,5h 9m,1 stop,No info,8660
+Jet Airways,10/4/2019,Delhi,Cochin,Check logic,20:03,11:36,15h 34m,3 stops,No info,16911
+Air Asia,22/4/2019,Mumbai,Hyderabad,Check logic,07:04,00:25,9h 10m,1 stop,No info,5856
+SpiceJet,12/6/2019,Delhi,Cochin,Check logic,07:10,08:00,8h 39m,2 stops,No info,6207
+IndiGo,23/6/2019,Delhi,Banglore,Check logic,10:10,05:23,6h 32m,1 stop,No info,5372
+IndiGo,5/3/2019,Mumbai,Hyderabad,Check logic,04:40,16:43,3h 45m,non-stop,No info,3389
+GoAir,24/4/2019,Delhi,Hyderabad,Check logic,00:29,18:29,12h 17m,2 stops,No info,7464
+SpiceJet,18/6/2019,Kolkata,Cochin,Check logic,10:27,00:01,9h 6m,1 stop,No info,5877
+Air India,26/3/2019,Delhi,Cochin,Check logic,02:07,22:24,10h 57m,2 stops,No info,13325
+GoAir,21/6/2019,Chennai,Banglore,Check logic,17:31,07:27,11h 33m,2 stops,No info,7346
+SpiceJet,9/5/2019,Kolkata,New Delhi,Check logic,00:22,04:40,9h 17m,2 stops,No info,7447
+Air India,11/5/2019,Mumbai,New Delhi,Check logic,06:48,17:04,12h 53m,2 stops,No info,11682
+Jet Airways,5/3/2019,Banglore,Hyderabad,Check logic,10:06,00:16,3h 23m,non-stop,No info,6393
+Jet Airways,4/6/2019,Chennai,New Delhi,Check logic,05:06,21:21,2h 12m,non-stop,No info,7743
+Multiple carriers,4/3/2019,Mumbai,Banglore,Check logic,12:50,14:45,5h 24m,non-stop,No info,4238
+IndiGo,11/3/2019,Banglore,New Delhi,Check logic,19:28,14:42,5h 57m,1 stop,No info,4128
+IndiGo,7/5/2019,Banglore,Cochin,Check logic,08:57,03:03,5h 3m,1 stop,No info,6697
+Air Asia,9/4/2019,Kolkata,New Delhi,Check logic,19:50,18:26,6h 24m,1 stop,No info,6187
+IndiGo,21/3/2019,Mumbai,New Delhi,Check logic,20:45,06:52,15h 58m,3 stops,No info,10992
+Air Asia,8/6/2019,Banglore,Cochin,Check logic,11:26,06:23,10h 26m,2 stops,No info,6548
+Vistara,9/4/2019,Mumbai,Kolkata,Check logic,02:27,08:26,2h 15m,non-stop,No info,6476
+SpiceJet,13/4/2019,Chennai,Banglore,Check logic,02:25,07:20,5h 33m,1 stop,No info,6398
+IndiGo,19/5/2019,Chennai,Cochin,Check logic,11:50,11:57,15h 35m,3 stops,No info,7130
+Air India,3/3/2019,Delhi,Hyderabad,Check logic,14:42,21:33,4h 27m,non-stop,No info,5741
+Jet Airways,17/6/2019,Delhi,Kolkata,Check logic,20:55,21:08,2h 48m,non-stop,No info,9131
+SpiceJet,15/4/2019,Delhi,Kolkata,Check logic,11:16,12:20,8h 35m,2 stops,No info,7416
+SpiceJet,17/6/2019,Chennai,Banglore,Check logic,02:08,04:25,15h 46m,3 stops,No info,8217
+Air India,4/4/2019,Kolkata,Banglore,Check logic,21:16,00:03,12h 23m,2 stops,No info,8066
+Jet Airways,24/4/2019,Chennai,Cochin,Check logic,00:34,08:32,5h 43m,non-stop,No info,9440
+Air India,18/6/2019,Mumbai,Kolkata,Check logic,18:38,11:07,7h 43m,1 stop,No info,6995
+Air Asia,23/3/2019,Kolkata,Banglore,Check logic,11:51,01:55,2h 6m,non-stop,No info,4537
+GoAir,7/3/2019,Banglore,New Delhi,Check logic,21:37,17:11,7h 52m,1 stop,No info,6302
+Multiple carriers,6/5/2019,Banglore,Hyderabad,Check logic,06:43,01:31,11h 21m,3 stops,No info,9654
+SpiceJet,8/6/2019,Delhi,Hyderabad,Check logic,19:34,14:33,4h 18m,non-stop,No info,4437
+GoAir,23/4/2019,Mumbai,Banglore,Check logic,05:48,13:37,5h 13m,non-stop,No info,3709
+IndiGo,11/5/2019,Delhi,New Delhi,Check logic,16:24,01:52,15h 6m,3 stops,No info,8430
+Jet Airways,3/4/2019,Delhi,New Delhi,Check logic,00:43,08:06,9h 3m,2 stops,No info,18000
+Vistara,24/6/2019,Banglore,Cochin,Check logic,07:15,05:36,5h 9m,non-stop,No info,6014
+Vistara,7/6/2019,Mumbai,New Delhi,Check logic,01:55,01:41,6h 47m,non-stop,No info,8039
+Air Asia,9/3/2019,Mumbai,Kolkata,Check logic,08:53,19:17,3h 27m,non-stop,No info,4098
+SpiceJet,20/6/2019,Kolkata,Hyderabad,Check logic,21:18,12:03,10h 24m,2 stops,No info,6137
+GoAir,18/6/2019,Mumbai,Kolkata,Check logic,01:46,10:02,8h 47m,1 stop,No info,5972
+GoAir,7/4/2019,Banglore,Kolkata,Check logic,04:53,00:48,13h 56m,3 stops,No info,9840
+Vistara,3/3/2019,Chennai,Hyderabad,Check logic,19:40,13:14,13h 7m,3 stops,No info,15453
+IndiGo,17/4/2019,Delhi,Hyderabad,Check logic,12:54,12:58,11h 8m,3 stops,No info,11079
+Multiple carriers,24/5/2019,Chennai,New Delhi,Check logic,21:45,20:20,12h 27m,2 stops,No info,8863
+Vistara,22/5/2019,Mumbai,Kolkata,Check logic,21:37,07:40,11h 18m,3 stops,No info,13495
+Jet Airways,14/3/2019,Banglore,Kolkata,Check logic,00:13,20:08,8h 51m,1 stop,No info,13442
+SpiceJet,27/4/2019,Mumbai,Banglore,Check logic,05:30,19:51,6h 14m,non-stop,No info,3707
+Air Asia,7/3/2019,Mumbai,New Delhi,Check logic,22:38,22:50,6h 9m,non-stop,No info,3159
+Vistara,9/6/2019,Delhi,Banglore,Check logic,08:02,21:52,10h 15m,2 stops,No info,11650
+Vistara,8/4/2019,Delhi,Kolkata,Check logic,07:07,15:08,2h 0m,non-stop,No info,6574
+Vistara,16/5/2019,Kolkata,Cochin,Check logic,13:27,11:16,13h 53m,3 stops,No info,12502
+Air Asia,12/6/2019,Banglore,Cochin,Check logic,10:54,00:52,8h 47m,2 stops,No info,5764
+Air India,24/5/2019,Mumbai,Cochin,Check logic,20:18,05:53,5h 33m,non-stop,No info,7377
+Multiple carriers,13/4/2019,Chennai,Cochin,Check logic,21:47,22:57,6h 19m,non-stop,No info,2894
+SpiceJet,5/3/2019,Mumbai,New Delhi,Check logic,21:48,02:33,6h 55m,1 stop,No info,5380
+Jet Airways,21/4/2019,Kolkata,Hyderabad,Check logic,13:13,21:05,2h 47m,non-stop,No info,8130
+Jet Airways,19/3/2019,Delhi,New Delhi,Check logic,07:33,04:44,5h 21m,1 stop,No info,10627
+SpiceJet,25/4/2019,Mumbai,Cochin,Check logic,16:14,20:29,8h 41m,2 stops,No info,6436
+Vistara,23/3/2019,Chennai,Hyderabad,Check logic,08:19,08:01,3h 33m,non-stop,No info,7414
+Jet Airways,16/5/2019,Delhi,New Delhi,Check logic,16:58,12:16,5h 51m,1 stop,No info,13786
+Multiple carriers,6/5/2019,Banglore,Cochin,Check logic,09:32,01:41,5h 57m,1 stop,No info,5730
+IndiGo,22/5/2019,Kolkata,Banglore,Check logic,12:57,03:54,7h 23m,1 stop,No info,4324
+Air Asia,5/3/2019,Kolkata,Cochin,Check logic,12:53,18:56,4h 45m,non-stop,No info,3387
+Multiple carriers,27/6/2019,Chennai,Hyderabad,Check logic,00:23,04:53,6h 40m,1 stop,No info,5016
+Air Asia,10/5/2019,Chennai,Kolkata,Check logic,06:29,07:37,6h 17m,1 stop,No info,4567
+Air Asia,11/4/2019,Delhi,New Delhi,Check logic,15:22,20:18,3h 7m,non-stop,No info,3743
+Air India,23/6/2019,Delhi,New Delhi,Check logic,09:37,11:20,14h 7m,3 stops,No info,11094
+GoAir,13/3/2019,Chennai,Banglore,Check logic,07:00,03:45,3h 45m,non-stop,No info,4058
+Vistara,24/6/2019,Delhi,Cochin,Check logic,10:06,08:37,15h 2m,3 stops,No info,14111
+GoAir,24/5/2019,Delhi,New Delhi,Check logic,13:41,17:14,5h 18m,non-stop,No info,4130
+SpiceJet,26/6/2019,Banglore,Hyderabad,Check logic,15:23,15:55,2h 20m,non-stop,No info,3883
+Multiple carriers,7/5/2019,Delhi,Kolkata,Check logic,04:01,07:21,7h 40m,1 stop,No info,5557
+Multiple carriers,4/6/2019,Kolkata,New Delhi,Check logic,14:38,05:08,13h 39m,3 stops,No info,8148
+Multiple carriers,22/3/2019,Banglore,Kolkata,Check logic,05:39,18:01,5h 3m,non-stop,No info,5067
+Multiple carriers,24/5/2019,Kolkata,Cochin,Check logic,21:45,20:25,5h 5m,non-stop,No info,3768
+Air India,15/5/2019,Chennai,New Delhi,Check logic,12:01,16:36,12h 52m,3 stops,No info,13199
+IndiGo,18/5/2019,Chennai,Banglore,Check logic,06:55,18:01,6h 3m,1 stop,No info,4024
+Jet Airways,19/4/2019,Banglore,Hyderabad,Check logic,04:15,03:44,8h 33m,1 stop,No info,8635
+Jet Airways,12/3/2019,Delhi,Hyderabad,Check logic,15:42,05:37,4h 7m,non-stop,No info,6907
+Air Asia,12/4/2019,Kolkata,Banglore,Check logic,05:34,11:21,7h 9m,1 stop,No info,6389
+SpiceJet,21/5/2019,Banglore,Hyderabad,Check logic,14:37,12:17,12h 38m,2 stops,No info,5690
+Air India,13/3/2019,Mumbai,Banglore,Check logic,14:54,19:43,15h 47m,3 stops,No info,10375
+Multiple carriers,17/4/2019,Mumbai,Hyderabad,Check logic,17:40,11:48,11h 47m,2 stops,No info,8379
+Air India,9/4/2019,Delhi,Banglore,Check logic,05:48,22:09,12h 13m,3 stops,No info,11044
+Multiple carriers,27/5/2019,Delhi,Cochin,Check logic,10:11,22:54,10h 26m,2 stops,No info,9144
+SpiceJet,17/5/2019,Banglore,Cochin,Check logic,17:10,21:24,8h 8m,2 stops,No info,6653
+Air Asia,18/5/2019,Banglore,Kolkata,Check logic,14:32,17:47,5h 26m,1 stop,No info,5084
+Jet Airways,21/5/2019,Chennai,New Delhi,Check logic,12:41,18:33,8h 3m,2 stops,No info,11715
+Vistara,4/6/2019,Delhi,Hyderabad,Check logic,09:26,03:00,12h 0m,2 stops,No info,10017
+GoAir,23/3/2019,Banglore,Kolkata,Check logic,19:06,08:11,6h 8m,1 stop,No info,5573
+SpiceJet,13/5/2019,Banglore,Hyderabad,Check logic,19:09,19:08,8h 26m,1 stop,No info,4658
+Air Asia,16/5/2019,Mumbai,Banglore,Check logic,14:41,03:00,8h 2m,2 stops,No info,6588
+IndiGo,24/3/2019,Kolkata,New Delhi,Check logic,10:47,00:23,4h 20m,non-stop,No info,4008
+Air Asia,19/4/2019,Kolkata,Cochin,Check logic,04:19,01:36,10h 2m,2 stops,No info,5277
+Air India,6/3/2019,Chennai,Banglore,Check logic,21:10,18:18,9h 41m,2 stops,No info,8396
+Multiple carriers,27/3/2019,Chennai,New Delhi,Check logic,11:47,20:57,8h 15m,1 stop,No info,6146
+Jet Airways,22/6/2019,Banglore,New Delhi,Check logic,05:06,03:21,9h 50m,1 stop,No info,9721
+SpiceJet,3/4/2019,Chennai,Cochin,Check logic,19:40,18:24,13h 44m,3 stops,No info,11303
+Jet Airways,17/5/2019,Chennai,Banglore,Check logic,07:50,20:04,12h 57m,2 stops,No info,15680
+SpiceJet,3/3/2019,Delhi,Banglore,Check logic,11:05,15:17,11h 48m,3 stops,No info,7213
+Air Asia,1/5/2019,Kolkata,Cochin,Check logic,10:49,02:57,4h 56m,non-stop,No info,4280
+Jet Airways,21/4/2019,Mumbai,Banglore,Check logic,14:47,10:55,12h 40m,2 stops,No info,10511
+IndiGo,2/6/2019,Kolkata,Cochin,Check logic,17:01,11:18,2h 43m,non-stop,No info,3989
+Air India,9/4/2019,Kolkata,Banglore,Check logic,11:06,09:48,5h 44m,non-stop,No info,7260
+Air India,13/6/2019,Mumbai,Hyderabad,Check logic,03:32,00:03,2h 6m,non-stop,No info,6243
+IndiGo,7/5/2019,Mumbai,New Delhi,Check logic,20:36,17:53,12h 46m,3 stops,No info,6972
+Vistara,9/6/2019,Delhi,Banglore,Check logic,04:15,11:16,6h 19m,1 stop,No info,9954
+Air India,21/6/2019,Banglore,Kolkata,Check logic,02:56,12:45,14h 34m,3 stops,No info,11727
+GoAir,18/4/2019,Delhi,Cochin,Check logic,09:18,00:17,6h 9m,non-stop,No info,4173
+GoAir,17/5/2019,Kolkata,New Delhi,Check logic,12:41,20:55,7h 34m,1 stop,No info,4528
+Air India,23/6/2019,Banglore,Cochin,Check logic,09:13,22:43,11h 39m,3 stops,No info,13082
+IndiGo,26/6/2019,Delhi,Kolkata,Check logic,22:02,21:42,10h 27m,2 stops,No info,6231
+Jet Airways,3/3/2019,Banglore,Hyderabad,Check logic,17:54,04:09,15h 34m,3 stops,No info,15629
+GoAir,13/4/2019,Mumbai,Banglore,Check logic,21:36,15:50,8h 16m,2 stops,No info,7112
+Air Asia,17/4/2019,Mumbai,Banglore,Check logic,17:06,16:17,14h 0m,3 stops,No info,8874
+SpiceJet,12/6/2019,Delhi,Banglore,Check logic,02:02,01:58,9h 27m,2 stops,No info,6319
+Air Asia,11/3/2019,Delhi,Cochin,Check logic,09:05,15:14,2h 0m,non-stop,No info,3853
+Air Asia,7/3/2019,Delhi,Banglore,Check logic,04:04,15:22,9h 20m,1 stop,No info,4857
+Jet Airways,8/3/2019,Delhi,Kolkata,Check logic,03:54,12:19,15h 47m,3 stops,No info,18627
+GoAir,17/6/2019,Mumbai,Banglore,Check logic,09:10,09:49,6h 18m,non-stop,No info,5057
+Vistara,22/4/2019,Banglore,New Delhi,Check logic,06:58,18:56,3h 50m,non-stop,No info,7494
+IndiGo,3/6/2019,Chennai,Cochin,Check logic,12:31,11:19,4h 50m,non-stop,No info,3780
+Air Asia,1/5/2019,Banglore,Hyderabad,Check logic,04:53,08:55,8h 53m,2 stops,No info,7145
+Multiple carriers,5/5/2019,Mumbai,Hyderabad,Check logic,09:36,08:45,2h 36m,non-stop,No info,3502
+Jet Airways,22/3/2019,Chennai,Cochin,Check logic,22:35,08:01,4h 11m,non-stop,No info,6523
+Multiple carriers,18/4/2019,Kolkata,Banglore,Check logic,03:02,21:53,13h 38m,3 stops,No info,11240
+IndiGo,22/3/2019,Delhi,Cochin,Check logic,00:23,08:42,3h 33m,non-stop,No info,4186
+GoAir,20/3/2019,Banglore,New Delhi,Check logic,18:34,12:32,8h 3m,1 stop,No info,6478
+Air India,6/5/2019,Chennai,Hyderabad,Check logic,17:37,21:11,3h 34m,non-stop,No info,5887
+SpiceJet,22/5/2019,Kolkata,Banglore,Check logic,09:46,12:42,11h 30m,2 stops,No info,6503
+Vistara,7/3/2019,Mumbai,Hyderabad,Check logic,02:51,07:54,6h 43m,non-stop,No info,6190
+Air India,19/4/2019,Banglore,New Delhi,Check logic,00:46,02:44,11h 48m,3 stops,No info,11007
+Air Asia,16/4/2019,Mumbai,Hyderabad,Check logic,03:41,00:06,8h 52m,1 stop,No info,5731
+IndiGo,9/6/2019,Delhi,Banglore,Check logic,14:11,12:48,11h 50m,2 stops,No info,7417
+Air Asia,14/6/2019,Delhi,New Delhi,Check logic,16:10,14:13,4h 17m,non-stop,No info,4481
+SpiceJet,10/5/2019,Chennai,Kolkata,Check logic,13:12,16:30,4h 41m,non-stop,No info,2952
+Jet Airways,26/6/2019,Delhi,Hyderabad,Check logic,15:29,12:40,6h 36m,non-stop,No info,8836
+Vistara,21/6/2019,Mumbai,Hyderabad,Check logic,05:23,05:19,7h 27m,1 stop,No info,10659
+Multiple carriers,16/6/2019,Mumbai,Cochin,Check logic,06:11,11:11,11h 33m,3 stops,No info,10732
+IndiGo,17/5/2019,Banglore,Cochin,Check logic,12:08,06:42,6h 23m,non-stop,No info,3177
+Jet Airways,23/6/2019,Mumbai,Banglore,Check logic,16:16,15:28,12h 7m,2 stops,No info,11106
+Air Asia,26/6/2019,Chennai,Hyderabad,Check logic,12:29,09:52,8h 51m,1 stop,No info,4986
+Vistara,22/3/2019,Chennai,Cochin,Check logic,16:44,19:18,5h 22m,1 stop,No info,10141
+Vistara,20/3/2019,Kolkata,Cochin,Check logic,15:44,22:35,5h 33m,non-stop,No info,7342
+IndiGo,16/6/2019,Mumbai,New Delhi,Check logic,03:12,09:31,14h 55m,3 stops,No info,7686
+Vistara,24/3/2019,Chennai,New Delhi,Check logic,14:15,03:08,7h 58m,1 stop,No info,8457
+Air Asia,9/6/2019,Banglore,Cochin,Check logic,15:13,08:55,8h 23m,2 stops,No info,7535
+SpiceJet,19/5/2019,Chennai,Kolkata,Check logic,18:05,00:34,5h 19m,non-stop,No info,3195
+Air Asia,13/3/2019,Chennai,Hyderabad,Check logic,14:46,01:24,5h 37m,1 stop,No info,4093
+Air India,18/4/2019,Banglore,Kolkata,Check logic,11:42,20:35,11h 6m,3 stops,No info,11864
+IndiGo,13/5/2019,Chennai,Cochin,Check logic,12:09,09:23,7h 40m,1 stop,No info,7147
+IndiGo,23/6/2019,Chennai,Banglore,Check logic,10:34,09:01,2h 30m,non-stop,No info,2784
+SpiceJet,7/3/2019,Banglore,New Delhi,Check logic,05:06,09:48,5h 38m,non-stop,No info,3104
